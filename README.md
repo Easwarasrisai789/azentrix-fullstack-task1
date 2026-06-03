@@ -1,70 +1,62 @@
-# Getting Started with Create React App
+﻿# Azentrix Fullstack Task Manager
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A React dashboard application for managing financial transactions, analytics, and user authentication.
 
-## Available Scripts
+## Project Overview
 
-In the project directory, you can run:
+This repository contains the invista app, built with React and Firebase.
 
-### `npm start`
+It includes:
+- src/pages — app screens like Dashboard, Transactions, Analytics, Settings, Login, Register, and TransactionHistory
+- src/layout — Sidebar, Topbar, and other layout components
+- src/context — authentication context and app state management
+- src/firebase — Firebase initialization and configuration
+- src/services — Firestore and backend service utilities
+- src/routes — app routing structure
+- src/assets — static images and assets
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Key Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- Dashboard with analytics and transaction summary
+- Transaction history and transaction management pages
+- Firebase authentication support
+- Firestore integration for storing user and transaction data
+- Responsive sidebar and navigation layout
 
-### `npm test`
+## Setup
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Install dependencies:
 
-### `npm run build`
+`ash
+npm install
+`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Start the app locally:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+`ash
+npm start
+`
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-### `npm run eject`
+## Build
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Create a production build:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+`ash
+npm run build
+`
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Production files are generated in the uild/ folder.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Repository
 
-## Learn More
+This project is stored at:
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+https://github.com/Easwarasrisai789/azentrix-fullstack-task1
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Notes
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- The app is based on Create React App.
+- Update src/firebase/firebase.js with your Firebase config before deploying.
+- The current repository branch is main, and this README is for the active project.
